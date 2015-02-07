@@ -7,10 +7,23 @@ Here's a custom configuration example for autodiscovering and automounting serve
 * the auto.master file is the landing template pointing to one or more other templates for specific media types
 * the auto.smb2 is the custom Samba configuration, it draws it inspiration from the auto.smb provided by Ubuntu, but adds support for user/password thanks to an external credential file
 
-Before copying these files to /etc/ you will require to install autofs (sudo apt-get install autofs).
+Before copying these files to /etc/ you will require to install autofs.
+
+    sudo apt-get install autofs
+
 You would also have to update the credential file with your user/password.
 
 ## Troubleshooting
-You need to be able to resolve the server name, the cifs-utils package may be useful (sudo apt-get install cifs-utils).
+You need to be able to resolve the server name, the cifs-utils package may be useful.
 
-The auto.smb2 file must have the execute mode (sudo chmod +x /etc/auto.smb2).
+    sudo apt-get install cifs-utils
+
+The auto.smb2 file must have the execute mode.
+
+    sudo chmod +x /etc/auto.smb2.
+
+Debug issues by stopping autofs (sudo service autofs stop) and running automount.
+
+    sudo automount --verbose --debug --foreground /etc/auto.master
+
+Make sure smbclient is installed (sudo apt-get install smbclient).
