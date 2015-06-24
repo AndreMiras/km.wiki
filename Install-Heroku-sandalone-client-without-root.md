@@ -17,3 +17,6 @@ if [ -d "$HOME/bin" ] ; then
 fi
 ```
 Therefore, next time you log on your shell, you should have heroku binary available in your PATH.
+
+## Credit
+https://toolbelt.heroku.com/install.sh
