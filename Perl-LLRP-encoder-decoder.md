@@ -4,9 +4,7 @@
 The LLRP Perl tookkit (LTKPerl) gives access to a LLRP encoder/decoder.
 
 ## Download
-At the time of writing the latest version of LTKPerl is 1.0.0.5 and can be downloaded from:
-
-http://sourceforge.net/projects/llrp-toolkit/files/llrp-toolkit/ltkperl/1.0.0.5/
+At the time of writing the latest version is [LTKPerl-1.0.0.5](http://sourceforge.net/projects/llrp-toolkit/files/llrp-toolkit/ltkperl/1.0.0.5/).
 
 
 ## Dependencies
